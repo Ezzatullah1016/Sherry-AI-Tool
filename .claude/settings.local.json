@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh -o StrictHostKeyChecking=no root@187.77.129.112 \"echo connected && pwd && ls /\")",
+      "Bash(ssh -o StrictHostKeyChecking=no -p 22 root@187.77.129.112 \"echo connected && pwd && ls /\")",
+      "Bash(sshpass -p '#RmtFFF7kyignsc' ssh -o StrictHostKeyChecking=no root@187.77.129.112 \"echo connected && pwd && ls /\")",
+      "Bash(SSHPASS='#RmtFFF7kyignsc' sshpass -e ssh -o StrictHostKeyChecking=no root@187.77.129.112 \"echo connected && pwd && ls /\")",
+      "Bash(expect -c ':*)",
+      "Bash(python3 -c \"import paramiko; print\\('paramiko available'\\)\")",
+      "Bash(python -c \"import paramiko; print\\('paramiko available'\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(pip --version)",
+      "Bash(npm --version)"
+    ]
+  }
+}
